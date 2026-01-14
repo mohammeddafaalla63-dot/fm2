@@ -21,28 +21,64 @@ document.addEventListener('click', (e) => {
     }
 });
 
-// Language Switcher
+// Language Switcher with Pure English and Arabic
 const langButtons = document.querySelectorAll('.lang-btn');
 let currentLang = 'ar';
 
 const translations = {
     ar: {
-        logo: 'فيتمان جيم',
+        logo: 'FITMAN GYM',
         nav: ['الرئيسية', 'من نحن', 'العضويات', 'المدربين', 'اتصل بنا'],
-        heroTitle: 'فيتمان: حيث تسكن القوة',
+        heroTitle: 'FITMAN: حيث تسكن القوة',
         heroSubtitle: 'حوّل جسمك. أطلق قوتك الكامنة',
         heroCta: 'ابدأ رحلتك الآن',
         aboutTitle: 'من نحن',
-        aboutText: 'مع خبرة تمتد لـ 15 عاماً في مجال اللياقة البدنية وكمال الأجسام للرجال، يُعد فيتمان جيم الوجهة الأولى للرياضيين الجادين. مدربونا المعتمدون يحملون شهادات تدريب دولية وحصدوا العديد من جوائز اللياقة البدنية. نحن متخصصون في تدريب القوة، بناء العضلات، وتحويل التفاني إلى نتائج ملموسة.',
+        aboutText: 'مع خبرة تمتد لـ 15 عاماً في مجال اللياقة البدنية وكمال الأجسام للرجال، يُعد FITMAN GYM الوجهة الأولى للرياضيين الجادين. مدربونا المعتمدون يحملون شهادات تدريب دولية وحصدوا العديد من جوائز اللياقة البدنية. نحن متخصصون في تدريب القوة، بناء العضلات، وتحويل التفاني إلى نتائج ملموسة.',
+        highlightBoxes: ['أكثر من 15 عاماً من الخبرة', 'مدربون معتمدون دولياً', 'منشأة حائزة على جوائز'],
         membershipTitle: 'خطط العضوية',
+        packages: {
+            bronze: {
+                title: 'البرونزية',
+                price: '40,000 جنيه سوداني',
+                period: '/شهرياً',
+                features: ['دخول 3 أيام أسبوعياً', 'تدريب ذاتي', 'الوصول للمعدات الأساسية'],
+                button: 'اختر الخطة'
+            },
+            silver: {
+                title: 'الفضية',
+                price: '50,000 جنيه سوداني',
+                period: '/شهرياً',
+                badge: 'الأكثر شعبية',
+                features: ['دخول 4 أيام أسبوعياً', 'مدرب شخصي مشمول', 'الوصول للمعدات المتقدمة'],
+                button: 'اختر الخطة'
+            },
+            gold: {
+                title: 'الذهبية',
+                price: '60,000 جنيه سوداني',
+                period: '/شهرياً',
+                features: ['دخول غير محدود (طوال الأسبوع)', 'تدريب متخصص مجاني', 'غرفة خزائن VIP', 'استشارات تغذية'],
+                button: 'اختر الخطة'
+            }
+        },
         trainersTitle: 'تعرف على خبرائنا',
+        trainers: [
+            { name: 'المدرب أحمد', specialty: 'أخصائي تدريب القوة', description: 'مدرب كمال أجسام معتمد بخبرة تزيد عن 10 سنوات' },
+            { name: 'المدرب محمد', specialty: 'أخصائي تدريب القوة', description: 'مدرب كمال أجسام معتمد بخبرة تزيد عن 10 سنوات' },
+            { name: 'المدرب حسن', specialty: 'أخصائي تدريب القوة', description: 'مدرب كمال أجسام معتمد بخبرة تزيد عن 10 سنوات' }
+        ],
         testimonialsTitle: 'ماذا يقول أعضاؤنا',
+        testimonials: [
+            { text: 'FITMAN GYM غيّر حياتي تماماً! المدربون محترفون والمعدات من الدرجة الأولى. اكتسبت 15 كيلو من العضلات في 6 أشهر!', author: 'عمر خالد' },
+            { text: 'أفضل نادي في المدينة! الجو محفز والمدربون يهتمون حقاً بتقدمك. أوصي به بشدة!', author: 'يوسف أحمد' },
+            { text: 'منشأة رائعة مع معدات حديثة. ساعدتني جلسات التدريب الشخصي على تحقيق أهدافي في كمال الأجسام!', author: 'كريم حسن' }
+        ],
         contactTitle: 'تواصل معنا',
         contactHeading: 'مستعد للبدء؟',
+        contactAddress: 'الخرطوم، السودان',
         footerTagline: 'حيث تسكن القوة',
         footerQuickLinks: 'روابط سريعة',
         footerFollow: 'تابعنا',
-        footerCopyright: '© 2024 فيتمان جيم. جميع الحقوق محفوظة.'
+        footerCopyright: '© 2024 FITMAN GYM. جميع الحقوق محفوظة.'
     },
     en: {
         logo: 'FITMAN GYM',
@@ -51,16 +87,52 @@ const translations = {
         heroSubtitle: 'Transform Your Body. Unleash Your Strength.',
         heroCta: 'START YOUR JOURNEY',
         aboutTitle: 'WHO WE ARE',
-        aboutText: 'With 15 years of experience in men\'s fitness and bodybuilding, Fitman Gym stands as the premier destination for serious athletes. Our certified professional trainers hold international coaching certifications and have earned multiple fitness awards. We specialize in strength training, muscle building, and transforming dedication into results.',
+        aboutText: 'With 15 years of experience in men\'s fitness and bodybuilding, FITMAN GYM stands as the premier destination for serious athletes. Our certified professional trainers hold international coaching certifications and have earned multiple fitness awards. We specialize in strength training, muscle building, and transforming dedication into results.',
+        highlightBoxes: ['15+ Years Experience', 'Certified Trainers', 'Award-Winning Facility'],
         membershipTitle: 'MEMBERSHIP PLANS',
+        packages: {
+            bronze: {
+                title: 'BRONZE',
+                price: '40,000 SDG',
+                period: '/Month',
+                features: ['3 Days/Week Access', 'Self-Training', 'Basic Equipment Access'],
+                button: 'CHOOSE PLAN'
+            },
+            silver: {
+                title: 'SILVER',
+                price: '50,000 SDG',
+                period: '/Month',
+                badge: 'MOST POPULAR',
+                features: ['4 Days/Week Access', 'Personal Trainer Included', 'Premium Equipment Access'],
+                button: 'CHOOSE PLAN'
+            },
+            gold: {
+                title: 'GOLD',
+                price: '60,000 SDG',
+                period: '/Month',
+                features: ['Unlimited Access (Full Week)', 'Free Specialized Coaching', 'VIP Locker Room', 'Nutrition Consultation'],
+                button: 'CHOOSE PLAN'
+            }
+        },
         trainersTitle: 'MEET OUR EXPERTS',
+        trainers: [
+            { name: 'Coach Ahmed', specialty: 'Strength Training Specialist', description: 'Certified bodybuilding coach with 10+ years experience' },
+            { name: 'Coach Mohammed', specialty: 'Strength Training Specialist', description: 'Certified bodybuilding coach with 10+ years experience' },
+            { name: 'Coach Hassan', specialty: 'Strength Training Specialist', description: 'Certified bodybuilding coach with 10+ years experience' }
+        ],
         testimonialsTitle: 'WHAT OUR MEMBERS SAY',
+        testimonials: [
+            { text: 'FITMAN GYM completely changed my life! The trainers are professional and the equipment is top-notch. I gained 15kg of muscle in 6 months!', author: 'Omar Khalid' },
+            { text: 'Best gym in the city! The atmosphere is motivating and the trainers really care about your progress. Highly recommended!', author: 'Youssef Ahmed' },
+            { text: 'Amazing facility with modern equipment. The personal training sessions helped me achieve my bodybuilding goals!', author: 'Karim Hassan' }
+        ],
         contactTitle: 'GET IN TOUCH',
         contactHeading: 'READY TO START?',
+        contactAddress: 'Khartoum, Sudan',
         footerTagline: 'Where Power Resides',
         footerQuickLinks: 'Quick Links',
         footerFollow: 'Follow Us',
-        footerCopyright: '© 2024 Fitman Gym. All Rights Reserved.'
+        footerCopyright: '© 2024 FITMAN GYM. All Rights Reserved.'
     }
 };
 
@@ -76,16 +148,15 @@ langButtons.forEach(btn => {
 });
 
 function switchLanguage(lang) {
+    const t = translations[lang];
+    
     // Update HTML attributes
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     document.body.style.direction = lang === 'ar' ? 'rtl' : 'ltr';
     document.body.style.textAlign = lang === 'ar' ? 'right' : 'left';
     
-    // Update content
-    const t = translations[lang];
-    
-    // Logo
+    // Logo (always FITMAN GYM)
     document.querySelector('.nav-logo h2').textContent = t.logo;
     
     // Navigation
@@ -110,14 +181,71 @@ function switchLanguage(lang) {
     // About text
     document.querySelector('.about-text p').textContent = t.aboutText;
     
+    // Highlight boxes
+    const highlightBoxes = document.querySelectorAll('.highlight-box h3');
+    highlightBoxes.forEach((box, index) => {
+        box.textContent = t.highlightBoxes[index];
+    });
+    
+    // Pricing packages
+    const pricingCards = document.querySelectorAll('.pricing-card');
+    pricingCards[0].querySelector('.package-title').textContent = t.packages.bronze.title;
+    pricingCards[0].querySelector('.price').textContent = t.packages.bronze.price;
+    pricingCards[0].querySelector('.period').textContent = t.packages.bronze.period;
+    pricingCards[0].querySelector('.package-button').textContent = t.packages.bronze.button;
+    
+    pricingCards[1].querySelector('.package-title').textContent = t.packages.silver.title;
+    pricingCards[1].querySelector('.price').textContent = t.packages.silver.price;
+    pricingCards[1].querySelector('.period').textContent = t.packages.silver.period;
+    pricingCards[1].querySelector('.package-button').textContent = t.packages.silver.button;
+    pricingCards[1].querySelector('.popular-badge').textContent = t.packages.silver.badge;
+    
+    pricingCards[2].querySelector('.package-title').textContent = t.packages.gold.title;
+    pricingCards[2].querySelector('.price').textContent = t.packages.gold.price;
+    pricingCards[2].querySelector('.period').textContent = t.packages.gold.period;
+    pricingCards[2].querySelector('.package-button').textContent = t.packages.gold.button;
+    
+    // Package features
+    pricingCards[0].querySelectorAll('.package-features li').forEach((li, index) => {
+        li.innerHTML = `<i class="fas fa-check"></i> ${t.packages.bronze.features[index]}`;
+    });
+    pricingCards[1].querySelectorAll('.package-features li').forEach((li, index) => {
+        li.innerHTML = `<i class="fas fa-check"></i> ${t.packages.silver.features[index]}`;
+    });
+    pricingCards[2].querySelectorAll('.package-features li').forEach((li, index) => {
+        li.innerHTML = `<i class="fas fa-check"></i> ${t.packages.gold.features[index]}`;
+    });
+    
+    // Trainers
+    const trainerCards = document.querySelectorAll('.trainer-card');
+    trainerCards.forEach((card, index) => {
+        card.querySelector('.trainer-name').textContent = t.trainers[index].name;
+        card.querySelector('.trainer-specialty').textContent = t.trainers[index].specialty;
+        card.querySelector('.trainer-description').textContent = t.trainers[index].description;
+    });
+    
+    // Testimonials
+    const testimonialCards = document.querySelectorAll('.testimonial-card');
+    testimonialCards.forEach((card, index) => {
+        card.querySelector('.testimonial-text').textContent = t.testimonials[index].text;
+        card.querySelector('.testimonial-author h4').textContent = t.testimonials[index].author;
+    });
+    
     // Contact
     document.querySelector('.contact-heading').textContent = t.contactHeading;
+    document.querySelector('.contact-item:last-child span').textContent = t.contactAddress;
     
     // Footer
     document.querySelector('.footer-column p').textContent = t.footerTagline;
     document.querySelectorAll('.footer-column h4')[0].textContent = t.footerQuickLinks;
     document.querySelectorAll('.footer-column h4')[1].textContent = t.footerFollow;
     document.querySelector('.footer-bottom p').textContent = t.footerCopyright;
+    
+    // Footer links
+    const footerLinks = document.querySelectorAll('.footer-column ul li a');
+    footerLinks.forEach((link, index) => {
+        link.textContent = t.nav[index];
+    });
     
     // Add smooth transition
     document.body.style.transition = 'all 0.3s ease';
@@ -178,7 +306,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         e.preventDefault();
         const target = document.querySelector(this.getAttribute('href'));
         if (target) {
-            const offsetTop = target.offsetTop - 80; // Account for fixed navbar
+            const offsetTop = target.offsetTop - 80;
             window.scrollTo({
                 top: offsetTop,
                 behavior: 'smooth'
@@ -273,15 +401,16 @@ style.textContent = `
 `;
 document.head.appendChild(style);
 
-// WhatsApp Integration
+// WhatsApp Integration with correct number
+const whatsappNumber = '249110252527';
+
 document.querySelectorAll('.social-icon.whatsapp').forEach(icon => {
     icon.addEventListener('click', function(e) {
         e.preventDefault();
-        const phoneNumber = '249123456789'; // Replace with actual number
         const message = currentLang === 'ar' ? 
-            'مرحباً، أريد معرفة المزيد عن عضوية نادي فيتمان' : 
-            'Hello, I want to know more about Fitman Gym membership';
-        const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            'مرحباً، أريد معرفة المزيد عن عضوية FITMAN GYM' : 
+            'Hello, I want to know more about FITMAN GYM membership';
+        const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
         window.open(whatsappUrl, '_blank');
     });
 });
@@ -290,11 +419,10 @@ document.querySelectorAll('.social-icon.whatsapp').forEach(icon => {
 document.querySelectorAll('.package-button').forEach(button => {
     button.addEventListener('click', function() {
         const packageName = this.closest('.pricing-card').querySelector('.package-title').textContent;
-        const phoneNumber = '249123456789';
         const message = currentLang === 'ar' ? 
             `مرحباً، أنا مهتم بباقة ${packageName}` : 
             `Hello, I'm interested in the ${packageName} package`;
-        const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+        const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
         window.open(whatsappUrl, '_blank');
     });
 });
@@ -310,26 +438,6 @@ document.querySelector('.cta-button').addEventListener('click', function() {
         });
     }
 });
-
-// Image lazy loading optimization
-if ('IntersectionObserver' in window) {
-    const imageObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const img = entry.target;
-                if (img.dataset.src) {
-                    img.src = img.dataset.src;
-                    img.classList.remove('lazy');
-                }
-                imageObserver.unobserve(img);
-            }
-        });
-    });
-
-    document.querySelectorAll('img[data-src]').forEach(img => {
-        imageObserver.observe(img);
-    });
-}
 
 // Parallax effect for hero section
 window.addEventListener('scroll', () => {
@@ -364,7 +472,6 @@ let resizeTimer;
 window.addEventListener('resize', () => {
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => {
-        // Close mobile menu on resize
         if (window.innerWidth > 767) {
             hamburger.classList.remove('active');
             navMenu.classList.remove('active');
@@ -374,13 +481,11 @@ window.addEventListener('resize', () => {
 
 // Keyboard navigation support
 document.addEventListener('keydown', (e) => {
-    // ESC key closes mobile menu
     if (e.key === 'Escape' && navMenu.classList.contains('active')) {
         hamburger.classList.remove('active');
         navMenu.classList.remove('active');
     }
     
-    // Arrow keys for testimonial navigation
     if (e.key === 'ArrowLeft') {
         if (currentLang === 'ar') {
             nextTestimonial();
@@ -396,17 +501,4 @@ document.addEventListener('keydown', (e) => {
     }
 });
 
-// Performance monitoring
-if ('PerformanceObserver' in window) {
-    const perfObserver = new PerformanceObserver((list) => {
-        for (const entry of list.getEntries()) {
-            if (entry.loadTime > 3000) {
-                console.warn('Slow resource detected:', entry.name);
-            }
-        }
-    });
-    
-    perfObserver.observe({ entryTypes: ['resource'] });
-}
-
-console.log('فيتمان جيم - Website loaded successfully!');
+console.log('FITMAN GYM - Website loaded successfully!');
