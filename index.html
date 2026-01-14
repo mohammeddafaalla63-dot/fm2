@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="فيتمان جيم - نادي اللياقة البدنية وكمال الأجسام الأول للرجال في السودان">
+    <meta name="keywords" content="نادي رياضي, كمال أجسام, لياقة بدنية, تدريب القوة, الخرطوم">
+    <title>فيتمان جيم - حيث تسكن القوة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>فيتمان جيم</h2>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">من نحن</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#membership" class="nav-link">العضويات</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#trainers" class="nav-link">المدربين</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">اتصل بنا</a>
+                </li>
+            </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="ar" aria-label="العربية">
+                    <img src="https://flagcdn.com/w20/sd.png" alt="العربية" width="20">
+                </button>
+                <button class="lang-btn" data-lang="en" aria-label="English">
+                    <img src="https://flagcdn.com/w20/us.png" alt="English" width="20">
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger" aria-label="القائمة">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">فيتمان: حيث تسكن القوة</h1>
+            <p class="hero-subtitle">حوّل جسمك. أطلق قوتك الكامنة</p>
+            <button class="cta-button">ابدأ رحلتك الآن</button>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">من نحن</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="معدات النادي الرياضي">
+                </div>
+                <div class="about-text">
+                    <p>
+                        مع خبرة تمتد لـ 15 عاماً في مجال اللياقة البدنية وكمال الأجسام للرجال، يُعد فيتمان جيم الوجهة الأولى للرياضيين الجادين. مدربونا المعتمدون يحملون شهادات تدريب دولية وحصدوا العديد من جوائز اللياقة البدنية. نحن متخصصون في تدريب القوة، بناء العضلات، وتحويل التفاني إلى نتائج ملموسة.
+                    </p>
+                    <div class="highlight-boxes">
+                        <div class="highlight-box">
+                            <i class="fas fa-trophy"></i>
+                            <h3>أكثر من 15 عاماً من الخبرة</h3>
+                        </div>
+                        <div class="highlight-box">
+                            <i class="fas fa-certificate"></i>
+                            <h3>مدربون معتمدون دولياً</h3>
+                        </div>
+                        <div class="highlight-box">
+                            <i class="fas fa-medal"></i>
+                            <h3>منشأة حائزة على جوائز</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Section -->
+    <section id="membership" class="membership">
+        <div class="container">
+            <h2 class="section-title">خطط العضوية</h2>
+            <div class="pricing-cards">
+                <!-- Bronze Package -->
+                <div class="pricing-card">
+                    <h3 class="package-title">البرونزية</h3>
+                    <div class="package-price">
+                        <span class="price">40,000 جنيه سوداني</span>
+                        <span class="period">/شهرياً</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> دخول 3 أيام أسبوعياً</li>
+                        <li><i class="fas fa-check"></i> تدريب ذاتي</li>
+                        <li><i class="fas fa-check"></i> الوصول للمعدات الأساسية</li>
+                    </ul>
+                    <button class="package-button">اختر الخطة</button>
+                </div>
+
+                <!-- Silver Package (Popular) -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">الأكثر شعبية</div>
+                    <h3 class="package-title">الفضية</h3>
+                    <div class="package-price">
+                        <span class="price">50,000 جنيه سوداني</span>
+                        <span class="period">/شهرياً</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> دخول 4 أيام أسبوعياً</li>
+                        <li><i class="fas fa-check"></i> مدرب شخصي مشمول</li>
+                        <li><i class="fas fa-check"></i> الوصول للمعدات المتقدمة</li>
+                    </ul>
+                    <button class="package-button popular-btn">اختر الخطة</button>
+                </div>
+
+                <!-- Gold Package -->
+                <div class="pricing-card">
+                    <h3 class="package-title">الذهبية</h3>
+                    <div class="package-price">
+                        <span class="price">60,000 جنيه سوداني</span>
+                        <span class="period">/شهرياً</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> دخول غير محدود (طوال الأسبوع)</li>
+                        <li><i class="fas fa-check"></i> تدريب متخصص مجاني</li>
+                        <li><i class="fas fa-check"></i> غرفة خزائن VIP</li>
+                        <li><i class="fas fa-check"></i> استشارات تغذية</li>
+                    </ul>
+                    <button class="package-button">اختر الخطة</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers">
+        <div class="container">
+            <h2 class="section-title">تعرف على خبرائنا</h2>
+            <div class="trainer-cards">
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="المدرب أحمد">
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name">المدرب أحمد</h3>
+                        <p class="trainer-specialty">أخصائي تدريب القوة</p>
+                        <p class="trainer-description">مدرب كمال أجسام معتمد بخبرة تزيد عن 10 سنوات</p>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="المدرب محمد">
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name">المدرب محمد</h3>
+                        <p class="trainer-specialty">أخصائي تدريب القوة</p>
+                        <p class="trainer-description">مدرب كمال أجسام معتمد بخبرة تزيد عن 10 سنوات</p>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="المدرب حسن">
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name">المدرب حسن</h3>
+                        <p class="trainer-specialty">أخصائي تدريب القوة</p>
+                        <p class="trainer-description">مدرب كمال أجسام معتمد بخبرة تزيد عن 10 سنوات</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">ماذا يقول أعضاؤنا</h2>
+            <div class="testimonial-slider">
+                <button class="slider-arrow left-arrow" id="prevBtn" aria-label="السابق">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <div class="testimonial-container">
+                    <div class="testimonial-card active">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">فيتمان غيّر حياتي تماماً! المدربون محترفون والمعدات من الدرجة الأولى. اكتسبت 15 كيلو من العضلات في 6 أشهر!</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/100?img=12" alt="عمر خالد">
+                            <h4>عمر خالد</h4>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">أفضل نادي في المدينة! الجو محفز والمدربون يهتمون حقاً بتقدمك. أوصي به بشدة!</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/100?img=33" alt="يوسف أحمد">
+                            <h4>يوسف أحمد</h4>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">منشأة رائعة مع معدات حديثة. ساعدتني جلسات التدريب الشخصي على تحقيق أهدافي في كمال الأجسام!</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/100?img=51" alt="كريم حسن">
+                            <h4>كريم حسن</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-arrow right-arrow" id="nextBtn" aria-label="التالي">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-heading">مستعد للبدء؟</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+249 123 456 789</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@fitmangym.sd</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>الخرطوم، السودان</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-media">
+                    <div class="social-icons">
+                        <a href="#" class="social-icon facebook" aria-label="فيسبوك">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon instagram" aria-label="إنستغرام">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon whatsapp pulsing" aria-label="واتساب">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-icon email" aria-label="البريد الإلكتروني">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-divider"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>فيتمان جيم</h3>
+                    <p>حيث تسكن القوة</p>
+                </div>
+                <div class="footer-column">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#membership">العضويات</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>تابعنا</h4>
+                    <div class="footer-social">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="إنستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="البريد الإلكتروني"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 فيتمان جيم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
